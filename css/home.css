@@ -1,0 +1,22 @@
+/* Home Page */
+.home-section {
+    text-align: center;
+    padding: 70px 35px;
+}
+
+.home-section p {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .home-section {
+        padding: 40px 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-section {
+        padding: 28px 16px;
+    }
+}

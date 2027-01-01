@@ -1,0 +1,34 @@
+/* About Page */
+.about-intro {
+    margin-bottom: 20px;
+}
+
+.about-block {
+    background-color: #f4f7fb;
+    padding: 20px;
+    margin-top: 16px;
+    border-radius: 8px;
+    border-left: 4px solid #1e3a5f;
+}
+
+.about-block h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+    .about-block {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-intro {
+        margin-bottom: 14px;
+    }
+
+    .about-block {
+        padding: 14px;
+        margin-top: 12px;
+    }
+}
